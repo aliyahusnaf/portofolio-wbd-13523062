@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling dengan gradient background */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    line-height: 1.6;
+    background: #000000;
+    min-height: 100vh;
+    color: #ffffff;
+}
+
+/* Container menggunakan CSS Grid layout */
+.container {
+    display: grid;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    gap: 2rem;
+    grid-template-rows: auto 1fr;
+}
+
+/* Header section */
+header {
+    padding: 3rem 0;
+    text-align: left;
+}
+
+/* CSS Animation */
+@keyframes pulse {
+    0%, 100% { 
+        box-shadow: 0 0 0 0 rgba(102, 126, 234, 0.4);
+    }
+    50% { 
+        box-shadow: 0 0 0 15px rgba(102, 126, 234, 0);
+    }
+}
+
+/* Typography styling */
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+}
+
+.subtitle {
+    display: none;
+}
+
+.description {
+    font-size: 1.1rem;
+    color: #cccccc;
+    line-height: 1.7;
+    max-width: none;
+    margin: 0;
+}
+
+/* Main content area */
+main {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.1);
+}
+
+/* Section styling */
+.portfolio-section h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #000000;
+}
+
+/* Portfolio grid menggunakan CSS Grid (3x3) */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Portfolio item styling dengan rounded edges */
+.portfolio-item {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 2px solid #f0f0f0;
+}
+
+/* CSS hover effects */
+.portfolio-item:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    border-color: #FFD700;
+}
+
+/* Portfolio item headers */
+.portfolio-item h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+    color: #000000;
+    font-weight: 600;
+}
+
+/* Portfolio item descriptions */
+.portfolio-item p {
+    font-size: 0.9rem;
+    color: #666666;
+    line-height: 1.6;
+}
+
+/* Type indicators menggunakan CSS pseudo-elements */
+.portfolio-item::before {
+    content: '';
+    display: block;
+    width: 30px;
+    height: 3px;
+    background: #FFD700;
+    border-radius: 2px;
+    margin-bottom: 1rem;
+}
